@@ -1,1 +1,5 @@
-# Summer Research
+- git add: 准备备份
+- git commit: 在本地电脑生成一个历史版本记录
+- git log: 查看过去所有的提交历史和版本记录
+- git push: 云端同步
+- git pull: 下载更新
